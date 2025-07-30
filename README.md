@@ -32,3 +32,12 @@ The CUET Intra ML Contest aimed to empower students to develop Machine Learning 
 - ✅ Hands-on teamwork & experimentation
 
 ---
+
+## 📜 Credits
+
+- **Md Sagor Chowdhury**  
+  *Email:* [sagormdsagorchowdhury@gmail.com](mailto:sagormdsagorchowdhury@gmail.com)
+
+- **Adiba Fairooz Chowdhury**  
+  *Email:* [adibafairoozchowdhury@gmail.com](mailto:adibafairoozchowdhury@gmail.com)
+
