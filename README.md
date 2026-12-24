@@ -1,43 +1,29 @@
-#  Bengali Physics Problem Solving with AI (CUET Intra ML Contest)
+# Automated Bengali Physics MCQ Solver
 
-This repository contains our solution for the **"CUET Intra ML Contest"**, where we tackled the challenge of solving physics problems written in **Bengali**, a low-resource language, using Artificial Intelligence.
+This repository contains the implementation of our IEEE QPAIN 2026 paper, **"Automated Bengali Physics MCQ Solver: A Large Language Model Approach with Chain-of-Thought Reasoning."**
 
-We are thrilled to have secured:
+The study explores the reasoning capabilities of large language models (LLMs) in solving Bengali physics multiple-choice questions using zero-shot and few-shot chain-of-thought prompting. Among the evaluated models, Qwen3-14B achieved the highest accuracy of **86.75%** using few-shot chain-of-thought prompting.
 
-- **3rd Place** in **Phase I**
-- **90% Accuracy** on the Public Leaderboard  
-- **84% Accuracy** on the Private Leaderboard
+The project originated from the **CUET Intra ML Contest**, where our team secured **3rd place**, achieving **90% public** and **84% private leaderboard accuracy**.
 
----
+## Paper
 
-##  Problem Overview
+**Automated Bengali Physics MCQ Solver: A Large Language Model Approach with Chain-of-Thought Reasoning**
 
-The CUET Intra ML Contest aimed to empower students to develop Machine Learning solutions for real-world challenges in local languages.
+- **Authors:** Md. Sagor Chowdhury, Adiba Fairooz Chowdhury, Ayesha Banu, and Riad Hossain.
+- **Conference:** 2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN).
+- **Publisher:** IEEE, 2026.
+- **DOI:** [10.1109/QPAIN69676.2026.11545654](https://doi.org/10.1109/QPAIN69676.2026.11545654)
 
-### Objective:
-> Build an AI model capable of understanding and solving Bengali physics questions and selecting the correct answer from multiple-choice options.
+## Citation
 
----
+If you find this repository useful or use our code, methodology, or paper in your research, please cite our work:
 
-## Achievements & Highlights
-
-| Phase     | Public Accuracy | Private Accuracy | Rank         |
-|-----------|------------------|------------------|--------------|
-| Phase I   | 90%              | 84%              | 🥉 3rd Place |
-
-### Key Contributions:
--  Bengali NLP preprocessing
--  Deep Learning model for classification
--  Clean & efficient inference pipeline
--  Hands-on teamwork & experimentation
-
----
-
-##  Credits
-
-- **Md Sagor Chowdhury**  
-  *Email:* [sagormdsagorchowdhury@gmail.com](mailto:sagormdsagorchowdhury@gmail.com)
-
-- **Adiba Fairooz Chowdhury**  
-  *Email:* [adibafairoozchowdhury@gmail.com](mailto:adibafairoozchowdhury@gmail.com)
-
+```bibtex
+@inproceedings{chowdhury2026bengali,
+  author    = {Chowdhury, Md. Sagor and Chowdhury, Adiba Fairooz and Banu, Ayesha and Hossain, Riad},
+  title     = {Automated Bengali Physics MCQ Solver: A Large Language Model Approach with Chain-of-Thought Reasoning},
+  booktitle = {2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence \& Networking (QPAIN)},
+  year      = {2026},
+  doi       = {10.1109/QPAIN69676.2026.11545654}
+}
